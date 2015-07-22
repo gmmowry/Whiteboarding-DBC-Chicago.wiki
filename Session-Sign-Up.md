@@ -4,8 +4,8 @@
 | Stacks & Queues | Colin | 8/5 |
 | Recursion | Michael | 8/6 |
 | Big O | Lorena | 8/10 |
-| Linked Lists |  | 8/12 |
-| Trees |  | 8/13 |
+| Linked Lists | Glenna & Dalal | 8/12 |
+| Trees | Glenna & Dalal | 8/13 |
 | Intro to Whiteboarding | Lauren | 8/24 |
 | Stacks & Queues | Matt D. | 8/26 |
 | Recursion | Flori | 8/27 |
