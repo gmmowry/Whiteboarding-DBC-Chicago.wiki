@@ -12,7 +12,7 @@
 | Big O | Gabriela | 8/31 |
 | Linked Lists |  | 9/1 |
 | Trees | Lorena | 9/3 |
-| Intro to Whiteboarding |  | 9/14 |
+| Intro to Whiteboarding | Stephanie | 9/14 |
 | Stacks & Queues | Matt D. | 9/16 |
 | Recursion | Lauren | 9/17 |
 | Big O | Lorena | 9/21 |
