@@ -10,7 +10,7 @@
 | Stacks & Queues | Matt D. | 8/26 | 5:30-6:30pm |
 | Recursion | Flori | 8/27 | 12-1pm |
 | Big O | Gabriela | 8/31 | 12-1pm |
-| Linked Lists |  | 9/1 | 5:30-6:30pm |
+| Linked Lists | Danielle | 9/1 | 5:30-6:30pm |
 | Trees | Lorena | 9/3 | 12-1pm |
 | Intro to Whiteboarding | Stephanie | 9/14 | 12-1pm |
 | Stacks & Queues | Matt D. | 9/16 | 5:30-6:30pm |
@@ -18,14 +18,14 @@
 | Big O | Lorena | 9/21 | 12-1pm |
 | Linked Lists | Matt M. | 9/22 |
 | Trees |  | 9/24 | 12-1pm | 5:30-6:30pm |
-| Intro to Whiteboarding |  | 10/5 | 12-1pm |
-| Stacks & Queues |  | 10/7 | 5:30-6:30pm |
+| Intro to Whiteboarding | Lauren | 10/5 | 12-1pm |
+| Stacks & Queues | Taylor | 10/7 | 5:30-6:30pm |
 | Recursion |  | 10/8 | 12-1pm |
 | Big O | Gabriela | 10/12 | 12-1pm |
 | Linked Lists | Matt M. | 10/13 | 5:30-6:30pm |
 | Trees |  | 10/15 | 12-1pm |
 | Intro to Whiteboarding |  | 10/26 | 12-1pm |
-| Stacks & Queues |  | 10/28 | 5:30-6:30pm |
+| Stacks & Queues | Megan G. | 10/28 | 5:30-6:30pm |
 | Recursion |  | 10/29 | 12-1pm |
 | Big O |  | 11/2 | 12-1pm |
 | Linked Lists |  | 11/3 | 5:30-6:30pm |
