@@ -1,5 +1,5 @@
-|  Topic  | Name | Date |
-|---------|------|------|
+|  Topic  | Name | Date | Time |
+|---------|------|------|------|
 | Intro to Whiteboarding | Danielle | 8/3 | 12-1pm |
 | Stacks & Queues | Colin | 8/5 | 5:30-6:30pm |
 | Recursion | Michael | 8/6 | 12-1pm |
