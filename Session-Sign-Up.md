@@ -16,8 +16,8 @@
 | Stacks & Queues | Matt D. (needs replacement!) | 9/15 | 5:30-6:30pm |
 | Recursion | Lauren | 9/17 | 12-1pm |
 | Big O | Lorena | 9/21 | 12-1pm |
-| Linked Lists | Matt M. | 9/22 |
-| Trees |  | 9/24 | 12-1pm | 5:30-6:30pm |
+| Linked Lists | Matt M. | 9/22 | 5:30-6:30pm |
+| Trees |  | 9/24 | 12-1pm |
 | Intro to Whiteboarding | Lauren | 10/5 | 12-1pm |
 | Stacks & Queues | Taylor | 10/6 | 5:30-6:30pm |
 | Recursion |  | 10/8 | 12-1pm |
