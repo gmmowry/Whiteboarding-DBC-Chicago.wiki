@@ -6,7 +6,7 @@
 | Big O | Gabriela | 8/31 | 12-1pm |
 | Linked Lists | Danielle | 9/1 | 5:30-6:30pm |
 | Trees | Lorena | 9/3 | 12-1pm |
-| Intro to Whiteboarding | Stephanie | 9/14 | 12-1pm |
+| Intro to Whiteboarding |  | 9/14 | 12-1pm |
 | Stacks & Queues | Matt D. (needs replacement!) | 9/15 | 5:30-6:30pm |
 | Recursion | Lauren | 9/17 | 12-1pm |
 | Big O | Lorena | 9/21 | 12-1pm |
