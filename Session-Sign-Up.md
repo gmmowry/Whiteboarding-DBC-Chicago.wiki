@@ -25,13 +25,13 @@
 | Linked Lists |  | 11/3 | 5:30-6:30pm |
 | Trees |  | 11/5 | 12-1pm |
 | Intro to Whiteboarding | Lorena | 11/16 | 12-1pm |
-| Stacks & Queues |  | 11/17 | 5:30-6:30pm |
+| Stacks & Queues | Matt DuBois | 11/17 | 5:30-6:30pm |
 | Recursion |  | 11/19 | 12-1pm |
 | Big O |  | 11/23 | 12-1pm |
 | Linked Lists |  | 11/24 | 5:30-6:30pm |
 | Trees |  | 11/26 | 12-1pm |
 | Intro to Whiteboarding |  | 12/7 | 12-1pm |
-| Stacks & Queues |  | 12/8 | 5:30-6:30pm |
+| Stacks & Queues | Matt DuBois | 12/8 | 5:30-6:30pm |
 | Recursion |  | 12/10 | 12-1pm |
 | Big O |  | 12/14 | 12-1pm |
 | Linked Lists |  | 12/15 | 5:30-6:30pm |
