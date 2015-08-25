@@ -1,13 +1,13 @@
 |  Topic  | Name | Date | Time |
 |---------|------|------|------|
 | Intro to Whiteboarding | Lauren | 8/24 | 12-1pm |
-| Stacks & Queues | Matt D. (needs replacement!) | 8/25 | 5:30-6:30pm |
+| Stacks & Queues | Colin | 8/25 | 5:30-6:30pm |
 | Recursion | Flori | 8/27 | 12-1pm |
 | Big O | Gabriela | 8/31 | 12-1pm |
 | Linked Lists | Danielle | 9/1 | 5:30-6:30pm |
 | Trees |  | 9/3 | 12-1pm |
 | Intro to Whiteboarding | Lorena | 9/14 | 12-1pm |
-| Stacks & Queues | Matt D. (needs replacement!) | 9/15 | 5:30-6:30pm |
+| Stacks & Queues | Colin | 9/15 | 5:30-6:30pm |
 | Recursion | Lauren | 9/17 | 12-1pm |
 | Big O | Lorena | 9/21 | 12-1pm |
 | Linked Lists | Matt M. | 9/22 | 5:30-6:30pm |
