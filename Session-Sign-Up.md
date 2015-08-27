@@ -17,7 +17,7 @@
 | Recursion |  | 10/8 | Thu 12-1pm |
 | Big O | Gabriela | 10/12 | M 12-1pm |
 | Linked Lists | Matt M. | T 10/13 | 5:30-6:30pm |
-| Trees |  | 10/15 | Thu 12-1pm |
+| Trees |  | Thu 10/15 | Thu 12-1pm |
 | Intro to Whiteboarding |  | M 10/26 | 12-1pm |
 | Stacks & Queues | Megan G. | T 10/27 | 5:30-6:30pm |
 | Recursion |  | 10/29 | Thu 12-1pm |
