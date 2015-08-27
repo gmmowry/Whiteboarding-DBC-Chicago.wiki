@@ -29,10 +29,10 @@
 | Recursion |  | Thu 11/19 | 12-1pm |
 | Big O |  | M 11/23 | 12-1pm |
 | Linked Lists |  | T 11/24 | 5:30-6:30pm |
-| Trees |  | 11/26 | Thu 12-1pm |
+| Trees |  | Thu 11/26 | 12-1pm |
 | Intro to Whiteboarding |  | M 12/7 | 12-1pm |
 | Stacks & Queues | Matt DuBois | T 12/8 | 5:30-6:30pm |
 | Recursion |  | Thu 12/10 | 12-1pm |
-| Big O |  | M 12/14 | M 12-1pm |
+| Big O |  | M 12/14 | 12-1pm |
 | Linked Lists |  | T 12/15 | 5:30-6:30pm |
-| Trees |  | 12/17 | Thu 12-1pm |
+| Trees |  | Thu 12/17 | 12-1pm |
