@@ -5,7 +5,7 @@
 | Recursion | Flori |Thu 8/27 | 12-1pm |
 | Big O | Gabriela | M 8/31 | 12-1pm |
 | Linked Lists | Danielle | T 9/1 | 5:30-6:30pm |
-| Trees |  | Thu 9/3 | 12-1pm |
+| Trees | Glenna & Dalal | Thu 9/3 | 12-1pm |
 | Intro to Whiteboarding | Lorena | M 9/14 | 12-1pm |
 | Stacks & Queues | Colin | T 9/15 | 5:30-6:30pm |
 | Recursion | Lauren | Thu 9/17 | 12-1pm |
