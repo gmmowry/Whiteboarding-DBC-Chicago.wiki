@@ -5,7 +5,7 @@
 | Recursion | Lauren | Thu 9/17 | 12-1pm |
 | Big O | Lorena | M 9/21 | 12-1pm |
 | Linked Lists | Matt M. | T 9/22 | 5:30-6:30pm |
-| Trees |  | Thu 9/24 | 12-1pm |
+| Trees | Glenna & Dalal | Thu 9/24 | 12-1pm |
 | Intro to Whiteboarding | Lauren | M 10/5 | 12-1pm |
 | Stacks & Queues | Taylor | T 10/6 | 5:30-6:30pm |
 | Recursion | Mak | Thu 10/8 | 12-1pm |
