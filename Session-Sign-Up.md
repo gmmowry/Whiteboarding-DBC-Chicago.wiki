@@ -16,7 +16,7 @@
 | Stacks & Queues | Megan G. | T 10/27 | 5:30-6:30pm |
 | Recursion | Mak | Thu 10/29 | 12-1pm |
 | Big O |  | M 11/2 | 12-1pm |
-| Linked Lists |  | T 11/3 | 5:30-6:30pm |
+| Linked Lists | Bane | T 11/3 | 5:30-6:30pm |
 | Trees | Mak | Thu 11/5 | 12-1pm |
 | Intro to Whiteboarding | Lorena | M 11/16 | 12-1pm |
 | Stacks & Queues | Matt DuBois | T 11/17 | 5:30-6:30pm |
