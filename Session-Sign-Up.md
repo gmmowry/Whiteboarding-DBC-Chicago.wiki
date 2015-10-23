@@ -7,11 +7,11 @@
 | Linked Lists | Bane | T 11/3 | 5:30-6:30pm |
 | Trees | Mak | Thu 11/5 | 12-1pm |
 | Intro to Whiteboarding | Lorena | M 11/16 | 12-1pm |
+| Big O | Gabriela | M 11/16 | 5:30-6:30pm |
 | Linked Lists |  | T 11/17 | 12-1pm |
 | Stacks & Queues | Matt DuBois | T 11/17 | 5:30-6:30pm |
 | Recursion | Mak | Thu 11/19 | 12-1pm |
 | Trees |  | Thu 11/19 | 5:30-6:30pm |
-| Big O | Gabriela | M 11/23 | 12-1pm |
 | Intro to Whiteboarding | | M 12/7 | 12-1pm |
 | Stacks & Queues | Matt DuBois | T 12/8 | 5:30-6:30pm |
 | Recursion |  | Thu 12/10 | 12-1pm |
