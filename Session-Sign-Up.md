@@ -5,7 +5,7 @@
 | Recursion | Mak | Thu 10/29 | 12-1pm |
 | Big O | Gabriela | M 11/2 | 12-1pm |
 | Linked Lists | Bane | T 11/3 | 5:30-6:30pm |
-| Trees | Mak | Thu 11/5 | 12-1pm |
+| Trees | | Thu 11/5 | 12-1pm |
 | Intro to Whiteboarding | Lorena | M 11/16 | 12-1pm |
 | Big O | Gabriela | M 11/16 | 5:30-6:30pm |
 | Linked Lists |  | T 11/17 | 12-1pm |
