@@ -8,7 +8,7 @@
 | Trees | Celeen | Thu 11/19 | 5:30-6:30pm |
 | Intro to Whiteboarding | | M 12/7 | 12-1pm |
 | Stacks & Queues | Matt DuBois | T 12/8 | 5:30-6:30pm |
-| Recursion |  | Thu 12/10 | 12-1pm |
+| Recursion | Mak | Thu 12/10 | 12-1pm |
 | Big O |  | M 12/14 | 12-1pm |
 | Linked Lists |  | T 12/15 | 5:30-6:30pm |
 | Trees |  | Thu 12/17 | 12-1pm |
